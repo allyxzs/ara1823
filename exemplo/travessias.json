@@ -1,0 +1,43 @@
+{
+  "vehicle_height_m": 2.6,
+  "vehicle_length_m": 5.2,
+  "arrive_port_min": 420,
+  "crossings": [
+    {
+      "name": "Aurora 07:30",
+      "depart_min": 450,
+      "duration_min": 95,
+      "checkin_lead_min": 45,
+      "deck_height_m": 3.0,
+      "deck_length_m": 6.0,
+      "fare": 120
+    },
+    {
+      "name": "Brisa 09:00",
+      "depart_min": 540,
+      "duration_min": 80,
+      "checkin_lead_min": 40,
+      "deck_height_m": 2.4,
+      "deck_length_m": 5.5,
+      "fare": 95
+    },
+    {
+      "name": "Maré 11:15",
+      "depart_min": 675,
+      "duration_min": 110,
+      "checkin_lead_min": 60,
+      "deck_height_m": 4.2,
+      "deck_length_m": 9.0,
+      "fare": 150
+    },
+    {
+      "name": "Noturna 22:00",
+      "depart_min": 1320,
+      "duration_min": 420,
+      "checkin_lead_min": 90,
+      "deck_height_m": 4.5,
+      "deck_length_m": 10.0,
+      "fare": 260
+    }
+  ]
+}
